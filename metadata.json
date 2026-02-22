@@ -1,0 +1,7 @@
+{
+  "name": "DeepBlack Player",
+  "description": "Production-ready minimalist video player with 3-zone gesture logic, speed stitching, and playback persistence.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
